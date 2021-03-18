@@ -14,6 +14,27 @@ The Spring Tools 4 wiki contains a small migration guide, please take a look at 
 
 ## Latest STS3 Downloads
 
+### Spring Tool Suite 3.9.16 ([New and Noteworthy](https://docs.spring.io/sts/nan/v3916/NewAndNoteworthy.html))
+
+#### full distribution on Eclipse 4.19
+
+  * https://download.springsource.com/release/STS/3.9.16.RELEASE/dist/e4.19/spring-tool-suite-3.9.16.RELEASE-e4.19.0-win32-x86_64.zip
+  * https://download.springsource.com/release/STS/3.9.16.RELEASE/dist/e4.19/spring-tool-suite-3.9.16.RELEASE-e4.19.0-macosx-cocoa-x86_64.dmg
+  * https://download.springsource.com/release/STS/3.9.16.RELEASE/dist/e4.19/spring-tool-suite-3.9.16.RELEASE-e4.19.0-linux-gtk-x86_64.tar.gz
+
+#### full distribution on Eclipse 4.18
+
+  * https://download.springsource.com/release/STS/3.9.16.RELEASE/dist/e4.18/spring-tool-suite-3.9.16.RELEASE-e4.18.0-win32-x86_64.zip
+  * https://download.springsource.com/release/STS/3.9.16.RELEASE/dist/e4.18/spring-tool-suite-3.9.16.RELEASE-e4.18.0-macosx-cocoa-x86_64.dmg
+  * https://download.springsource.com/release/STS/3.9.16.RELEASE/dist/e4.18/spring-tool-suite-3.9.16.RELEASE-e4.18.0-linux-gtk-x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.19: https://download.springsource.com/release/TOOLS/update/3.9.16.RELEASE/e4.19/
+  * p2 repo for Eclipse 4.18: https://download.springsource.com/release/TOOLS/update/3.9.16.RELEASE/e4.18/
+
+## Previous STS3 Versions
+
 ### Spring Tool Suite 3.9.15 ([New and Noteworthy](https://docs.spring.io/sts/nan/v3915/NewAndNoteworthy.html))
 
 #### full distribution on Eclipse 4.18
@@ -39,8 +60,6 @@ The Spring Tools 4 wiki contains a small migration guide, please take a look at 
   * p2 repo for Eclipse 4.18: https://download.springsource.com/release/TOOLS/update/3.9.15.RELEASE/e4.18/
   * p2 repo for Eclipse 4.17: https://download.springsource.com/release/TOOLS/update/3.9.15.RELEASE/e4.17/
   * p2 repo for Eclipse 4.16: https://download.springsource.com/release/TOOLS/update/3.9.15.RELEASE/e4.16/
-
-## Previous STS3 Versions
 
 ### Spring Tool Suite 3.9.14 ([New and Noteworthy](https://docs.spring.io/sts/nan/v3914/NewAndNoteworthy.html))
 
