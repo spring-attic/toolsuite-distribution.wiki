@@ -14,6 +14,34 @@ The Spring Tools 4 wiki contains a small migration guide, please take a look at 
 
 ## Latest STS3 Downloads
 
+### Spring Tool Suite 3.9.18
+
+#### full distribution on Eclipse 4.21
+
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.21/spring-tool-suite-3.9.18.RELEASE-e4.21.0-win32-x86_64.zip
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.21/spring-tool-suite-3.9.18.RELEASE-e4.21.0-macosx-cocoa-x86_64.dmg
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.21/spring-tool-suite-3.9.18.RELEASE-e4.21.0-linux-gtk-x86_64.tar.gz
+
+#### full distribution on Eclipse 4.20
+
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.20/spring-tool-suite-3.9.18.RELEASE-e4.20.0-win32-x86_64.zip
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.20/spring-tool-suite-3.9.18.RELEASE-e4.20.0-macosx-cocoa-x86_64.dmg
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.20/spring-tool-suite-3.9.18.RELEASE-e4.20.0-linux-gtk-x86_64.tar.gz
+
+#### full distribution on Eclipse 4.19
+
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.19/spring-tool-suite-3.9.18.RELEASE-e4.19.0-win32-x86_64.zip
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.19/spring-tool-suite-3.9.18.RELEASE-e4.19.0-macosx-cocoa-x86_64.dmg
+  * https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.19/spring-tool-suite-3.9.18.RELEASE-e4.19.0-linux-gtk-x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.21: https://download.springsource.com/release/TOOLS/update/3.9.18.RELEASE/e4.21/
+  * p2 repo for Eclipse 4.20: https://download.springsource.com/release/TOOLS/update/3.9.18.RELEASE/e4.20/
+  * p2 repo for Eclipse 4.19: https://download.springsource.com/release/TOOLS/update/3.9.18.RELEASE/e4.19/
+
+## Previous STS3 Versions
+
 ### Spring Tool Suite 3.9.17 ([New and Noteworthy](https://docs.spring.io/sts/nan/v3917/NewAndNoteworthy.html))
 
 #### full distribution on Eclipse 4.20
@@ -39,8 +67,6 @@ The Spring Tools 4 wiki contains a small migration guide, please take a look at 
   * p2 repo for Eclipse 4.20: https://download.springsource.com/release/TOOLS/update/3.9.17.RELEASE/e4.20/
   * p2 repo for Eclipse 4.19: https://download.springsource.com/release/TOOLS/update/3.9.17.RELEASE/e4.19/
   * p2 repo for Eclipse 4.18: https://download.springsource.com/release/TOOLS/update/3.9.17.RELEASE/e4.18/
-
-## Previous STS3 Versions
 
 ### Spring Tool Suite 3.9.16 ([New and Noteworthy](https://docs.spring.io/sts/nan/v3916/NewAndNoteworthy.html))
 
